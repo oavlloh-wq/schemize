@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schemize"
+version = "0.1.0"
+description = "Infer a JSON Schema from example JSON values (for LLM tool params & structured outputs). Zero deps, offline."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Roland Nguyen", email = "rolandnguyenhqld@outlook.com" }]
+keywords = ["json-schema", "llm", "tool-calling", "structured-output", "schema-inference", "agents"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/oavlloh-wq/schemize"
+Repository = "https://github.com/oavlloh-wq/schemize"
+Issues = "https://github.com/oavlloh-wq/schemize/issues"
+
+[project.scripts]
+schemize = "schemize:main"
+
+[tool.setuptools]
+py-modules = ["schemize"]
